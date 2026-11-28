@@ -4,6 +4,7 @@ using System.Windows.Controls.Primitives;
 using System.Windows.Input;
 using System.Windows.Media;
 using WaveHawk.Models;
+using Track = WaveHawk.Models.Track;
 using WaveHawk.Services;
 
 namespace WaveHawk.Views;

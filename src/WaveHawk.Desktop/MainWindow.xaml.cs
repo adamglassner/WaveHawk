@@ -6,6 +6,7 @@ using System.Windows.Input;
 using System.Windows.Media.Animation;
 using System.Windows.Threading;
 using WaveHawk.Models;
+using Track = WaveHawk.Models.Track;
 using WaveHawk.Services;
 using WaveHawk.Views;
 

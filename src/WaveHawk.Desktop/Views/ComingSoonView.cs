@@ -2,6 +2,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using WaveHawk.Models;
+using Track = WaveHawk.Models.Track;
 
 namespace WaveHawk.Views;
 
